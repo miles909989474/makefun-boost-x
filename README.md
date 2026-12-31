@@ -1,5 +1,9 @@
 # make.fun Boost X 赏金
 
+[![make.fun](https://make.fun/badge/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261230-2000/miles909989474/makefun-boost-x/rank.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261230-2000/miles909989474/makefun-boost-x/reward.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
+
 Play code 为 `makefun-moss-sofa-sunbeam`。
 
 [replies.md](replies.md) 包含四条英文回复草稿和对应的原帖链接。手动发布后，将真实回复链接填入 [POSTS.json](POSTS.json) 的 `posts` 数组。初始内容为 `{"posts":[]}`。
